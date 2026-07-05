@@ -1,0 +1,12 @@
+streamlit
+pandas
+altair
+plotly
+numpy
+prophet
+pmdarima
+catboost
+xgboost
+lightgbm
+statsmodels
+ruptures
